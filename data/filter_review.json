@@ -1,0 +1,45 @@
+{
+  "dataset": "UCI 468",
+  "csv_sha256_prefix": "b3055ee355f5",
+  "date": "2026-12-13",
+  "unit": "session",
+  "metric": "ProductRelated",
+  "first_turn": {
+    "zh": "帮我看看浏览页数怎么分布",
+    "en": "Show the distribution of page counts.",
+    "sessions": 12330,
+    "mean_pages": 31.73
+  },
+  "follow_ups": [
+    {
+      "zh": "只看回访者呢？",
+      "en": "What about returning visitors only?",
+      "runs": 1,
+      "route": "model selection",
+      "observed": {"VisitorType": "Returning_Visitor"},
+      "intended": {"VisitorType": "Returning_Visitor"},
+      "sessions": 10551,
+      "mean_pages": 34.08
+    },
+    {
+      "zh": "只看有成交的回访者呢？",
+      "en": "What about returning visitors with a purchase?",
+      "runs": 2,
+      "route": "model selection",
+      "observed": {"VisitorType": "Returning_Visitor"},
+      "intended": {"VisitorType": "Returning_Visitor", "Revenue": "TRUE"},
+      "sessions": 10551,
+      "mean_pages": 34.08
+    },
+    {
+      "zh": "只看已成交的回访者呢？",
+      "en": "What about returning visitors who completed a purchase?",
+      "runs": 1,
+      "route": "rule fallback",
+      "observed": {"VisitorType": "Returning_Visitor", "Revenue": "TRUE"},
+      "intended": {"VisitorType": "Returning_Visitor", "Revenue": "TRUE"},
+      "sessions": 1470,
+      "mean_pages": 55.91
+    }
+  ]
+}

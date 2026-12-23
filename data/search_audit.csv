@@ -1,0 +1,23 @@
+query,mode,local,online,overlap,candidates,requests,top5_with_evidence
+商品行为,original,3,0,0,3,1,3
+商品行为,expanded,4,13,2,15,2,4
+用户研究,original,0,0,0,0,1,0
+用户研究,expanded,0,1,0,1,2,0
+用户旅程,original,3,0,0,3,1,3
+用户旅程,expanded,4,9,0,13,2,4
+心智,original,0,0,0,0,1,0
+心智,expanded,0,0,0,0,1,0
+clickstream,original,1,7,0,8,1,2
+clickstream,expanded,2,7,0,9,1,3
+user journey,original,0,9,0,9,1,0
+user journey,expanded,4,9,0,13,1,4
+customer journey,original,0,0,0,0,1,0
+customer journey,expanded,4,0,0,4,1,3
+VisitorType,original,1,0,0,1,1,1
+VisitorType,expanded,1,3,0,4,2,3
+product_id,original,2,0,0,2,1,2
+product_id,expanded,2,10,2,10,2,3
+WildChat,original,1,12,1,12,1,3
+WildChat,expanded,1,12,1,12,1,3
+air quality,original,3,12,0,15,1,0
+air quality,expanded,3,12,0,15,1,0
